@@ -2,9 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#05080F" />
   <title>aboltc (a⚡c) — Growth Engineering, Owned IP &amp; Digital Ecosystems</title>
-  <meta name="description" content="Philadelphia-based growth engineering, owned-IP monetization, automated content systems, and community architecture studio." />
+  <meta name="description" content="Philadelphia-based growth engineering, owned-IP monetization, automated content systems, and community architecture studio with 24/7 US–AUS operations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="aboltc (a⚡c)" />
+  <meta property="og:title" content="aboltc (a⚡c) — Growth Engineering, Owned IP &amp; Digital Ecosystems" />
+  <meta property="og:description" content="Full-funnel acquisition systems, high-margin digital product backends, autonomous content pipelines, and flagship brand communities with 24/7 US–AUS operations." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="aboltc (a⚡c) — Growth Engineering, Owned IP &amp; Digital Ecosystems" />
+  <meta name="twitter:description" content="Full-funnel acquisition systems, high-margin digital product backends, autonomous content pipelines, and flagship brand communities." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305080F'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23F2B84B' stroke-opacity='0.5' stroke-width='2'/%3E%3Cpath d='M36 10L18 35h13l-5 19 20-26H33l3-18z' fill='%23F2B84B'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -57,6 +66,7 @@
     .brand-lockup {
       pointer-events: auto; display: inline-flex; align-items: center;
       gap: 12px; cursor: pointer; text-decoration: none; color: var(--ivory);
+      background: transparent; border: none; font: inherit; text-align: left; padding: 0; border-radius: 10px;
     }
 
     .ac-emblem {
@@ -96,10 +106,15 @@
     .pulse-btn:hover { background: var(--volt); color: #070A12; }
 
     .orbit-hero {
-      position: fixed; left: 24px; right: 24px; bottom: calc(82px + env(safe-area-inset-bottom));
+      position: fixed; left: 24px; right: 24px; bottom: calc(84px + env(safe-area-inset-bottom));
       z-index: 10; pointer-events: none; display: flex; flex-direction: column;
       align-items: center; text-align: center;
       transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .orbit-hero::before {
+      content: ''; position: fixed; left: 0; right: 0; bottom: 0; height: 42vh;
+      background: linear-gradient(to top, rgba(5, 8, 15, 0.92) 0%, rgba(5, 8, 15, 0.62) 55%, rgba(5, 8, 15, 0) 100%);
+      pointer-events: none; z-index: -1;
     }
     body.panel-open .orbit-hero { opacity: 0; transform: translateY(18px); pointer-events: none !important; }
 
@@ -130,6 +145,25 @@
     .engage-trigger:hover { background: var(--volt); color: #060911; transform: translateY(-1px); }
     .engage-trigger span.bolt { color: var(--volt); font-size: 13px; }
     .engage-trigger:hover span.bolt { color: #060911; }
+
+    .hero-trust {
+      pointer-events: auto; margin-top: 13px; display: inline-flex; align-items: center;
+      flex-wrap: wrap; justify-content: center; gap: 7px;
+      font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--slate-muted);
+    }
+    .trust-label { color: var(--slate-muted); margin-right: 2px; }
+    .trust-link {
+      background: none; border: none; padding: 2px 4px; color: var(--slate-light);
+      font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer;
+      border-radius: 4px; transition: color 0.15s ease;
+    }
+    .trust-link:hover { color: var(--volt-bright); }
+    .trust-sep { opacity: 0.45; }
+
+    :is(button, a, input, textarea, [role="button"]):focus-visible {
+      outline: 2px solid var(--volt-bright); outline-offset: 2px;
+    }
 
     .spatial-drawer {
       position: fixed; top: 74px; right: 24px; bottom: 84px;
@@ -192,21 +226,37 @@
       font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--volt);
       background: var(--volt-soft); border: 1px solid rgba(242, 184, 75, 0.28);
       padding: 7px 11px; border-radius: 7px; margin-bottom: 13px;
-      display: flex; align-items: center; justify-content: space-between;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
     }
+    .voyage-count { white-space: nowrap; font-weight: 600; }
 
     .coord-group { display: inline-flex; gap: 5px; flex-wrap: wrap; }
     .case-coord {
       font-family: 'JetBrains Mono', monospace; font-size: 9.2px; color: var(--volt);
       background: rgba(242, 184, 75, 0.11); border: 1px solid rgba(242, 184, 75, 0.25);
-      padding: 2px 7px; border-radius: 4px; transition: all 0.15s ease;
+      padding: 2px 7px; border-radius: 4px; cursor: pointer; transition: all 0.15s ease;
     }
     .case-coord:hover { background: var(--volt); color: #060911; }
 
     .ethos-callout {
       background: var(--volt-soft); border-left: 2.5px solid var(--volt);
-      padding: 12px 14px; border-radius: 0 8px 8px 0; font-size: 12.8px; line-height: 1.55; color: var(--ivory); margin-bottom: 16px;
+      padding: 12px 14px; border-radius: 0 8px 8px 0; font-size: 12.8px; line-height: 1.55; color: var(--ivory); margin-bottom: 14px;
     }
+
+    .ops-corridor-bar {
+      background: var(--bg-card); border: 1px solid rgba(108, 229, 232, 0.3);
+      border-radius: 9px; padding: 11px 13px; margin-bottom: 14px;
+      display: flex; flex-direction: column; gap: 7px;
+    }
+    .ops-corridor-top {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    }
+    .ops-corridor-title {
+      font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.05em; color: var(--cyan-ion);
+    }
+    .ops-corridor-desc { font-size: 12px; line-height: 1.45; color: var(--slate-light); }
+
     .spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
     .spec-box { background: var(--bg-card); border: 1px solid var(--border-hairline); border-radius: 9px; padding: 12px 13px; }
     .spec-num { font-family: 'JetBrains Mono', monospace; font-size: 17px; font-weight: 600; color: var(--volt-bright); margin-bottom: 3px; }
@@ -273,15 +323,28 @@
       .hud-header { padding: max(12px, env(safe-area-inset-top)) 16px 10px; }
       .telemetry-pill, .engine-stamp { display: none; }
       .spatial-drawer {
-        top: auto; left: 10px; right: 10px; bottom: calc(68px + env(safe-area-inset-bottom));
-        width: auto; height: 56vh; height: 56dvh; transform: translateY(36px);
+        top: auto; left: 10px; right: 10px; bottom: calc(74px + env(safe-area-inset-bottom));
+        width: auto; height: 54vh; height: 54dvh; transform: translateY(36px);
       }
       body.panel-open .spatial-drawer { transform: translateY(0); }
       .drawer-body { padding: 16px 16px 20px; }
+      .drawer-close { min-height: 36px; padding: 7px 13px; }
       .panel-title { font-size: 26px; }
-      .dock-tab { padding: 8px 11px; font-size: 10px; }
+      .vector-pill { min-height: 36px; padding: 8px 13px; }
+      .dock-tab { min-height: 40px; padding: 10px 12px; font-size: 10px; }
       .dock-tab span.idx { display: none; }
-      .orbit-hero { bottom: calc(74px + env(safe-area-inset-bottom)); left: 16px; right: 16px; }
+      .orbit-hero { bottom: calc(78px + env(safe-area-inset-bottom)); left: 16px; right: 16px; }
+      .orbit-hero::before { height: 52vh; }
+      .hero-sub { margin-bottom: 13px; }
+      .hero-trust { margin-top: 10px; font-size: 9.5px; gap: 5px; }
+      .trust-label { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .status-dot { animation: none; }
+      .panel-section { animation: none; }
+      .storm-flash { display: none; }
+      .orbit-hero, .spatial-drawer { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
@@ -291,9 +354,9 @@
   <div class="storm-flash" id="stormFlash"></div>
 
   <header class="hud-header">
-    <a class="brand-lockup" onclick="closeDrawerAndReset()" title="Return to Open Orbit">
+    <button type="button" class="brand-lockup" onclick="closeDrawerAndReset()" title="Return to Open Orbit" aria-label="aboltc — Return to Open Orbit">
       <div class="ac-emblem" id="acEmblem">
-        <svg class="ac-svg" viewBox="0 0 88 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="a bolt c">
+        <svg class="ac-svg" viewBox="0 0 88 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M18.5 23.5V14.2C18.5 10.6 15.9 8.5 11.7 8.5C8.2 8.5 5.6 10.1 5 12.6H8.5C8.9 11.4 10.1 10.8 11.7 10.8C13.9 10.8 15.1 11.9 15.1 13.7V14.6L10.3 15.1C6.4 15.5 4.2 17.3 4.2 20.1C4.2 22.8 6.5 24.5 9.8 24.5C12.4 24.5 14.3 23.4 15.2 21.8V23.5H18.5ZM15.1 17.8C15.1 20.2 13.3 22 10.5 22C8.6 22 7.6 21.2 7.6 19.9C7.6 18.4 8.9 17.6 11.1 17.3L15.1 16.8V17.8Z" fill="#F4F1EA"/>
           <path d="M46.8 2L33.5 17.2H42.6L39.2 30L53.5 14.2H44.1L46.8 2Z" fill="#F2B84B"/>
           <path d="M71.8 24.5C76.1 24.5 79.1 22.1 79.7 18.6H76.2C75.7 20.6 74.1 21.8 71.8 21.8C68.6 21.8 66.6 19.5 66.6 16.5C66.6 13.5 68.6 11.2 71.8 11.2C74.1 11.2 75.7 12.4 76.2 14.4H79.7C79.1 10.9 76.1 8.5 71.8 8.5C66.5 8.5 63.1 11.9 63.1 16.5C63.1 21.1 66.5 24.5 71.8 24.5Z" fill="#F4F1EA"/>
@@ -303,14 +366,14 @@
         <span class="brand-name">aboltc</span>
         <span class="brand-coords" id="liveCoordHeader">39.95°N · 75.16°W // PHL</span>
       </div>
-    </a>
+    </button>
 
     <div class="header-right">
       <div class="telemetry-pill">
         <span class="status-dot"></span>
         <span id="azimuthReadout">HDG 052° · NORTH HEMISPHERE</span>
       </div>
-      <button class="pulse-btn" onclick="openSection('inquire', 0)">Inquire ⚡</button>
+      <button type="button" class="pulse-btn" onclick="openSection('inquire', 0)">Inquire ⚡</button>
     </div>
   </header>
 
@@ -320,14 +383,24 @@
     <p class="hero-sub">
       We build full-funnel acquisition systems, high-margin digital product backends, autonomous content pipelines, and flagship brand communities.
     </p>
-    <button class="engage-trigger" onclick="openSection('capabilities')">
-      <span class="bolt">⚡</span> Tap Beacons or Enter Telemetry
+    <button type="button" class="engage-trigger" onclick="openSection('capabilities')">
+      <span class="bolt" aria-hidden="true">⚡</span> Tap Beacons or Enter Telemetry
     </button>
+    <div class="hero-trust" aria-label="Selected client partners">
+      <span class="trust-label">Selected work:</span>
+      <button type="button" class="trust-link" onclick="openCaseDirect('wb', 3)">Warner Bros.</button>
+      <span class="trust-sep" aria-hidden="true">·</span>
+      <button type="button" class="trust-link" onclick="openCaseDirect('bentley', 4)">Bentley</button>
+      <span class="trust-sep" aria-hidden="true">·</span>
+      <button type="button" class="trust-link" onclick="openCaseDirect('linksdao', 1)">LinksDAO</button>
+      <span class="trust-sep" aria-hidden="true">·</span>
+      <button type="button" class="trust-link" onclick="openCaseDirect('e11even', 5)">E11EVEN</button>
+    </div>
   </section>
 
   <div class="engine-stamp">
-    <div>ENGINE // ORTHO-SPHERE + FRACTAL ARC v2.9</div>
-    <div id="fpsStamp">CENTER 42.0°N 52.0°W · DRAG OR TAP SPHERE</div>
+    <div>ENGINE // ORTHO-SPHERE + FRACTAL ARC v3.0</div>
+    <div id="fpsStamp">CENTER 42.0°N 52.0°W · PROGRADE W→E</div>
   </div>
 
   <aside class="spatial-drawer" id="spatialDrawer" aria-live="polite">
@@ -372,9 +445,9 @@
           <div class="cap-card">
             <div class="cap-head">
               <h3 class="cap-title"><span class="cap-idx">1.4</span>Community Architecture &amp; Stakeholder Comms</h3>
-              <span class="cap-tag">Enterprise Tested</span>
+              <span class="cap-tag">24/7 Capable</span>
             </div>
-            <p class="cap-desc">High-trust member ecosystems, Discord architecture, executive communications, and digital launch rollouts battle-tested across global entertainment, automotive, and hospitality icons.</p>
+            <p class="cap-desc">High-trust member ecosystems, Discord architecture, executive communications, and round-the-clock community operations tested across global entertainment, automotive, and hospitality icons.</p>
           </div>
         </div>
       </div>
@@ -385,53 +458,53 @@
         <h2 class="panel-title">Selected Work &amp; Proof</h2>
         <div class="voyage-hint">
           <span>⚡ Select any engagement or city badge to lock sphere</span>
-          <span>6 BEACONS</span>
+          <span class="voyage-count">7 GLOBAL BEACONS</span>
         </div>
 
         <div class="case-list" id="caseList">
-          <div class="case-card focused" data-case="highrises" onclick="focusCaseCard('highrises', 0)">
+          <div class="case-card focused" data-case="highrises" role="button" tabindex="0" onclick="focusCaseCard('highrises', 0)" onkeydown="onCardKey(event, 'highrises', 0)">
             <div class="case-top">
               <span class="case-client">Highrises: Art Deco &amp; Rowhomes</span>
-              <span class="case-coord">PHL · 39.95°N 75.16°W</span>
+              <button type="button" class="case-coord" onclick="event.stopPropagation(); focusCaseCard('highrises', 0)">PHL · 39.95°N 75.16°W</button>
             </div>
             <div class="case-scope">Growth Engineering · Meta Ads API · CRO · Wholesale</div>
             <p class="case-desc">Full-funnel e-commerce growth for architectural creator Chris Hytha &amp; Mark Houser: Advantage+ creative cohorts, custom Squarespace A/B landing pages, lifecycle email promos, Amazon launch, and 49-city bookstore wholesale rollout.</p>
           </div>
 
-          <div class="case-card" data-case="linksdao" onclick="focusCaseCard('linksdao', 1)">
+          <div class="case-card" data-case="linksdao" role="button" tabindex="0" onclick="focusCaseCard('linksdao', 1)" onkeydown="onCardKey(event, 'linksdao', 1)">
             <div class="case-top">
               <span class="case-client">LinksDAO</span>
               <div class="coord-group">
-                <span class="case-coord" onclick="event.stopPropagation(); focusCaseCard('linksdao', 1)">KC · 39.01°N 94.53°W</span>
-                <span class="case-coord" onclick="event.stopPropagation(); focusCaseCard('linksdao', 2)">SB · 57.67°N 03.09°W</span>
+                <button type="button" class="case-coord" onclick="event.stopPropagation(); focusCaseCard('linksdao', 1)">KC · 39.01°N 94.53°W</button>
+                <button type="button" class="case-coord" onclick="event.stopPropagation(); focusCaseCard('linksdao', 2)">SB · 57.67°N 03.09°W</button>
               </div>
             </div>
             <div class="case-scope">Co-Founded by Cooper Sherwin · 6,000+ Members · AI Content Ops</div>
             <p class="case-desc">Co-founded and led communications for a 6,000+ member modern golf organization. Acquired two clubs—initiating a Donald Ross restoration at Hillcrest in Kansas City and growing Spey Bay local membership 4.5x in Scotland before listing for sale—powered by a custom AI content pipeline.</p>
           </div>
 
-          <div class="case-card" data-case="wb" onclick="focusCaseCard('wb', 3)">
+          <div class="case-card" data-case="wb" role="button" tabindex="0" onclick="focusCaseCard('wb', 3)" onkeydown="onCardKey(event, 'wb', 3)">
             <div class="case-top">
               <span class="case-client">Warner Bros. — Batman / DC &amp; Looney Tunes</span>
-              <span class="case-coord">LAX · 34.15°N 118.34°W</span>
+              <button type="button" class="case-coord" onclick="event.stopPropagation(); focusCaseCard('wb', 3)">LAX · 34.15°N 118.34°W</button>
             </div>
             <div class="case-scope">Community Architecture · Moderation · Social Strategy</div>
             <p class="case-desc">Architected community infrastructure, moderation governance, content programming, and social media management supporting flagship Warner Bros. digital collector ecosystems.</p>
           </div>
 
-          <div class="case-card" data-case="bentley" onclick="focusCaseCard('bentley', 4)">
+          <div class="case-card" data-case="bentley" role="button" tabindex="0" onclick="focusCaseCard('bentley', 4)" onkeydown="onCardKey(event, 'bentley', 4)">
             <div class="case-top">
               <span class="case-client">Bentley Motors</span>
-              <span class="case-coord">UK · 53.09°N 02.44°W</span>
+              <button type="button" class="case-coord" onclick="event.stopPropagation(); focusCaseCard('bentley', 4)">UK · 53.09°N 02.44°W</button>
             </div>
             <div class="case-scope">Luxury Digital Launch · Community &amp; Social Management</div>
             <p class="case-desc">Designed community architecture, brand-safe moderation standards, and high-touch social media management for Bentley Motors’ inaugural digital collector initiative.</p>
           </div>
 
-          <div class="case-card" data-case="e11even" onclick="focusCaseCard('e11even', 5)">
+          <div class="case-card" data-case="e11even" role="button" tabindex="0" onclick="focusCaseCard('e11even', 5)" onkeydown="onCardKey(event, 'e11even', 5)">
             <div class="case-top">
               <span class="case-client">E11EVEN Miami — Captain’s Club</span>
-              <span class="case-coord">MIA · 25.78°N 80.19°W</span>
+              <button type="button" class="case-coord" onclick="event.stopPropagation(); focusCaseCard('e11even', 5)">MIA · 25.78°N 80.19°W</button>
             </div>
             <div class="case-scope">VIP Membership Ecosystem · Content &amp; Social Strategy</div>
             <p class="case-desc">Built the private digital membership hub, content calendar, and member relations infrastructure for Miami hospitality landmark E11EVEN’s Captain’s Club.</p>
@@ -441,29 +514,44 @@
 
       <!-- 03: STUDIO -->
       <div class="panel-section" id="sec-studio">
-        <div class="panel-kicker">03 // Studio Ethos</div>
+        <div class="panel-kicker">03 // Studio Ethos &amp; Coverage</div>
         <h2 class="panel-title">From Dead Reckoning to Precision Telemetry</h2>
         <p class="panel-lead">Founded in Philadelphia in 2022, <strong>aboltc (a⚡c)</strong> operates as a senior growth-engineering and digital-ecosystems partner for ambitious creators, consumer &amp; golf brands, and funded technology teams.</p>
+
+        <div class="ops-corridor-bar">
+          <div class="ops-corridor-top">
+            <span class="ops-corridor-title">24/7 Follow-the-Sun Operations</span>
+            <div class="coord-group">
+              <button type="button" class="case-coord" onclick="lockOntoBeacon(0, true, false)">PHL · 39.95°N 75.16°W</button>
+              <button type="button" class="case-coord" onclick="lockOntoBeacon(6, true, false)">ADL · 34.93°S 138.60°E</button>
+            </div>
+          </div>
+          <p class="ops-corridor-desc">
+            Paired with scalable operations in <strong>Adelaide, Australia</strong> (+15.5h offset from Philadelphia), we provide true round-the-clock execution, launch monitoring, and full-timezone coverage when projects demand 24-hour support.
+          </p>
+        </div>
+
         <div class="ethos-callout">For centuries, tall ships crossed uncharted oceans by pairing celestial geometry with harnessing the weather. We apply that same discipline to digital markets—replacing guesswork with instrumented funnels, owned audience equity, and clean automation.</div>
+
         <div class="spec-grid">
           <div class="spec-box">
             <div class="spec-num">Fortune 500 → Seed</div>
             <div class="spec-label">Trusted across global entertainment &amp; luxury icons as well as independent creators.</div>
           </div>
           <div class="spec-box">
-            <div class="spec-num">Senior-Only</div>
-            <div class="spec-label">Direct execution by principal operators—zero junior agency handoffs or bloated retainers.</div>
+            <div class="spec-num">Senior-Led</div>
+            <div class="spec-label">Direct execution by principal operators—zero junior agency handoffs or bloated overhead.</div>
           </div>
           <div class="spec-box">
             <div class="spec-num">API-First</div>
             <div class="spec-label">Custom pipelines connecting Meta Ads, e-commerce, analytics, and automated publishing.</div>
           </div>
           <div class="spec-box">
-            <div class="spec-num">Aligned</div>
-            <div class="spec-label">Structured as focused monthly retainers or base-plus-upside revenue partnerships.</div>
+            <div class="spec-num">24-Hr Ready</div>
+            <div class="spec-label">US East Coast + South Australia coverage for continuous global launch &amp; community ops.</div>
           </div>
         </div>
-        <button class="submit-btn" style="width:100%;" onclick="openSection('inquire', 0)">Plot a Q1 Engagement ⚡</button>
+        <button type="button" class="submit-btn" style="width:100%;" onclick="openSection('inquire', 0)">Plot an Engagement ⚡</button>
       </div>
 
       <!-- 04: INQUIRE -->
@@ -473,6 +561,7 @@
         <p class="panel-lead">Tell us what you’re building or scaling. Dispatches route directly to our Philadelphia desk (<strong>cooper@aboltc.com</strong>).</p>
 
         <form class="inquire-form" id="inquireForm" onsubmit="handleInquirySubmit(event)">
+          <input type="text" name="_honey" id="inpHoney" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div class="field-group">
             <label class="field-label" for="inpName">Name &amp; Brand / Organization</label>
             <input class="field-input" id="inpName" name="name" type="text" required placeholder="Jane Doe — Acme Co." />
@@ -483,11 +572,11 @@
           </div>
           <div class="field-group">
             <label class="field-label">Primary Vector</label>
-            <div class="vector-pills" id="vectorPills">
-              <button type="button" class="vector-pill selected" onclick="selectVector(this)">Growth &amp; Paid Funnels</button>
-              <button type="button" class="vector-pill" onclick="selectVector(this)">Owned-IP / Creator Backend</button>
-              <button type="button" class="vector-pill" onclick="selectVector(this)">AI Content Pipeline</button>
-              <button type="button" class="vector-pill" onclick="selectVector(this)">Community &amp; Comms</button>
+            <div class="vector-pills" id="vectorPills" role="group" aria-label="Primary Vector">
+              <button type="button" class="vector-pill selected" aria-pressed="true" onclick="selectVector(this)">Growth &amp; Paid Funnels</button>
+              <button type="button" class="vector-pill" aria-pressed="false" onclick="selectVector(this)">Owned-IP / Creator Backend</button>
+              <button type="button" class="vector-pill" aria-pressed="false" onclick="selectVector(this)">AI Content Pipeline</button>
+              <button type="button" class="vector-pill" aria-pressed="false" onclick="selectVector(this)">Community &amp; 24/7 Ops</button>
             </div>
             <input type="hidden" id="inpVector" name="scope" value="Growth & Paid Funnels" />
           </div>
@@ -504,11 +593,11 @@
   </aside>
 
   <nav class="spatial-dock-wrap" aria-label="Primary Sections">
-    <div class="spatial-dock">
-      <button class="dock-tab" data-sec="capabilities" onclick="openSection('capabilities')"><span class="idx">01</span>Capabilities</button>
-      <button class="dock-tab" data-sec="work" onclick="openSection('work', 0)"><span class="idx">02</span>Work</button>
-      <button class="dock-tab" data-sec="studio" onclick="openSection('studio')"><span class="idx">03</span>Studio</button>
-      <button class="dock-tab" data-sec="inquire" onclick="openSection('inquire', 0)"><span class="idx">04</span>Inquire</button>
+    <div class="spatial-dock" role="tablist">
+      <button type="button" class="dock-tab" role="tab" aria-selected="false" data-sec="capabilities" onclick="openSection('capabilities')"><span class="idx">01</span>Capabilities</button>
+      <button type="button" class="dock-tab" role="tab" aria-selected="false" data-sec="work" onclick="openSection('work', 0)"><span class="idx">02</span>Work</button>
+      <button type="button" class="dock-tab" role="tab" aria-selected="false" data-sec="studio" onclick="openSection('studio')"><span class="idx">03</span>Studio</button>
+      <button type="button" class="dock-tab" role="tab" aria-selected="false" data-sec="inquire" onclick="openSection('inquire', 0)"><span class="idx">04</span>Inquire</button>
     </div>
   </nav>
 
@@ -524,17 +613,20 @@
     const DEG = Math.PI / 180;
     let width = 0, height = 0, dpr = 1;
 
+    // 7 Global Beacons: NA + UK/Scotland + Adelaide 24/7 Ops
     const BEACONS = [
-      { id: 0, caseKey: 'highrises', code: 'PHL · HQ', lat: 39.95, lon: -75.16, align: 'right', dy: -2 },
-      { id: 1, caseKey: 'linksdao',  code: 'KC · LINKSDAO', lat: 39.01, lon: -94.53, align: 'left',  dy: -3 },
-      { id: 2, caseKey: 'linksdao',  code: 'SB · LINKSDAO', lat: 57.67, lon: -3.09, align: 'right', dy: -5 },
-      { id: 3, caseKey: 'wb',        code: 'LAX · WARNER BROS', lat: 34.15, lon: -118.34, align: 'left', dy: 5 },
-      { id: 4, caseKey: 'bentley',   code: 'UK · BENTLEY', lat: 53.09, lon: -2.44, align: 'right', dy: 6 },
-      { id: 5, caseKey: 'e11even',   code: 'MIA · E11EVEN', lat: 25.78, lon: -80.19, align: 'right', dy: 5 }
+      { id: 0, sec: 'work',   caseKey: 'highrises', code: 'PHL · HQ',          lat: 39.95,  lon: -75.16, align: 'right', dy: -2 },
+      { id: 1, sec: 'work',   caseKey: 'linksdao',  code: 'KC · LINKSDAO',     lat: 39.01,  lon: -94.53, align: 'left',  dy: -3 },
+      { id: 2, sec: 'work',   caseKey: 'linksdao',  code: 'SB · LINKSDAO',     lat: 57.67,  lon: -3.09,  align: 'right', dy: -5 },
+      { id: 3, sec: 'work',   caseKey: 'wb',        code: 'LAX · WARNER BROS', lat: 34.15,  lon: -118.34,align: 'left',  dy: 5  },
+      { id: 4, sec: 'work',   caseKey: 'bentley',   code: 'UK · BENTLEY',      lat: 53.09,  lon: -2.44,  align: 'right', dy: 6  },
+      { id: 5, sec: 'work',   caseKey: 'e11even',   code: 'MIA · E11EVEN',     lat: 25.78,  lon: -80.19, align: 'right', dy: 5  },
+      { id: 6, sec: 'studio', caseKey: null,        code: 'ADL · 24/7 OPS',    lat: -34.93, lon: 138.60, align: 'right', dy: 0  }
     ];
 
+    // Great-Circle Connections (including trans-Pacific PHL/LAX -> Adelaide 24/7 Ops)
     const ARCS = [
-      [0, 1], [1, 2], [0, 2], [0, 3], [0, 4], [0, 5]
+      [0, 1], [1, 2], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6]
     ];
 
     const CONTINENTS = [
@@ -581,17 +673,28 @@
       x: Math.random(), y: Math.random(), r: Math.random() * 1.3 + 0.35, alpha: Math.random() * 0.55 + 0.15, phase: Math.random() * Math.PI * 2
     }));
 
+    const reducedMotionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let prefersReducedMotion = reducedMotionMQ.matches;
+    if (reducedMotionMQ.addEventListener) {
+      reducedMotionMQ.addEventListener('change', (e) => { prefersReducedMotion = e.matches; });
+    }
+
+    // Boot centered on North America / North Atlantic, spinning West-to-East (+velLon)
     let rotLat = 42 * DEG;
-    let rotLon = 52 * DEG;
-    let velLon = -0.0013;
+    let rotLon = 72 * DEG;
+    let velLon = prefersReducedMotion ? 0 : 0.0012;
     let velLat = 0;
     let targetLon = null;
     let targetLat = null;
     let activeBeaconIds = [0];
+    let pendingBoltBeaconId = null;
     let isPanelOpen = false;
     let centerShiftX = 0, centerShiftY = 0;
     let projectedBeacons = [];
     let activeBolts = [];
+    let rafId = null;
+    let lastAzimuthText = '';
+    let lastFpsText = '';
 
     function resize() {
       dpr = Math.min(window.devicePixelRatio || 1, 2.5);
@@ -636,9 +739,12 @@
 
     function triggerLightningToScreenPoint(tx, ty, cx, cy, R, subtle = false) {
       const northPole = projectVec3({ x: 0, y: -1, z: 0 }, cx, cy, R);
+      const southPole = projectVec3({ x: 0, y: 1, z: 0 }, cx, cy, R);
       let startX, startY;
-      if (northPole.z > 0.05 && Math.hypot(tx - northPole.x, ty - northPole.y) > 18) {
+      if (northPole.z > 0.08 && Math.hypot(tx - northPole.x, ty - northPole.y) > 18) {
         startX = northPole.x; startY = northPole.y;
+      } else if (southPole.z > 0.08 && Math.hypot(tx - southPole.x, ty - southPole.y) > 18) {
+        startX = southPole.x; startY = southPole.y;
       } else {
         const angle = Math.atan2(ty - cy, tx - cx) + (Math.random() - 0.5) * 0.8;
         startX = cx + Math.cos(angle) * R * 0.96; startY = cy + Math.sin(angle) * R * 0.96;
@@ -646,7 +752,7 @@
       const segments = createLightningBolt(startX, startY, tx, ty, Math.max(22, Math.hypot(tx - startX, ty - startY) * 0.27));
       activeBolts.push({ segments, tx, ty, born: performance.now(), life: subtle ? 340 : 520, subtle });
 
-      if (!subtle) {
+      if (!subtle && !prefersReducedMotion) {
         stormFlash.style.opacity = '1';
         acEmblem.classList.add('surge');
         setTimeout(() => { stormFlash.style.opacity = '0'; }, 90);
@@ -669,29 +775,39 @@
       activeBeaconIds = (highlightGroup && b.caseKey === 'linksdao') ? [1, 2] : [idx];
       const latDir = b.lat >= 0 ? 'N' : 'S', lonDir = b.lon >= 0 ? 'E' : 'W';
       slerpToLatLon(b.lat, b.lon, `${Math.abs(b.lat).toFixed(2)}°${latDir} · ${Math.abs(b.lon).toFixed(2)}°${lonDir} // ${b.code.split(' ')[0]}`);
-
-      if (fireBolt) {
-        setTimeout(() => {
-          const proj = projectedBeacons.find(p => p.id === idx);
-          const { cx, cy, R } = getSphereMetrics();
-          if (proj && proj.z > -0.1) triggerLightningToScreenPoint(proj.x, proj.y, cx, cy, R, false);
-        }, 140);
-      }
+      pendingBoltBeaconId = fireBolt ? idx : null;
     }
 
     function getSphereMetrics() {
       const isMobile = width <= 860;
       const desiredX = isPanelOpen && !isMobile ? -Math.min(width * 0.23, 270) : 0;
-      const desiredY = isPanelOpen && isMobile ? -height * 0.27 : 0;
-      centerShiftX += (desiredX - centerShiftX) * 0.09;
-      centerShiftY += (desiredY - centerShiftY) * 0.09;
+
+      let targetCy, baseScale;
+      if (isMobile) {
+        if (isPanelOpen) {
+          const headerBottom = 58;
+          const drawerTop = Math.max(headerBottom + 120, height - 74 - height * 0.54);
+          const availH = Math.max(100, drawerTop - headerBottom);
+          targetCy = headerBottom + availH * 0.5;
+          baseScale = Math.min(width * 0.28, availH * 0.36);
+        } else {
+          targetCy = height * 0.31;
+          baseScale = Math.min(width * 0.34, height * 0.215);
+        }
+      } else {
+        targetCy = isPanelOpen ? height * 0.47 : height * 0.385;
+        baseScale = isPanelOpen
+          ? Math.min(width * 0.25, height * 0.32)
+          : Math.min(width * 0.235, height * 0.285);
+      }
+
+      const desiredY = targetCy - height * 0.47;
+      centerShiftX += (desiredX - centerShiftX) * 0.1;
+      centerShiftY += (desiredY - centerShiftY) * 0.1;
 
       const cx = width * 0.5 + centerShiftX;
       const cy = height * 0.47 + centerShiftY;
-      const baseScale = isMobile
-        ? (isPanelOpen ? Math.min(width * 0.30, height * 0.165) : Math.min(width * 0.38, height * 0.27))
-        : Math.min(width * 0.26, height * 0.33);
-      return { cx, cy, R: Math.max(92, baseScale) };
+      return { cx, cy, R: Math.max(72, baseScale) };
     }
 
     let isDragging = false, lastX = 0, lastY = 0, movedDist = 0;
@@ -710,8 +826,10 @@
       if (movedDist < 9) {
         const hit = findHitBeacon(clientX, clientY);
         const { cx, cy, R } = getSphereMetrics();
-        if (hit) { openSection('work', hit.id); highlightCaseByKey(hit.caseKey); }
-        else if (Math.hypot(clientX - cx, clientY - cy) <= R * 1.18) {
+        if (hit) {
+          openSection(hit.sec, hit.id);
+          if (hit.caseKey) highlightCaseByKey(hit.caseKey);
+        } else if (Math.hypot(clientX - cx, clientY - cy) <= R * 1.18) {
           triggerLightningToScreenPoint(clientX, clientY, cx, cy, R, false);
           if (!isPanelOpen) openSection('capabilities');
         }
@@ -742,7 +860,7 @@
     }
 
     function drawAstrolabeRing(cx, cy, R, now) {
-      const outerR = R * 1.15, slowSpin = now * 0.000035;
+      const outerR = R * 1.15, slowSpin = -now * 0.000035;
       ctx.save(); ctx.translate(cx, cy);
       ctx.beginPath(); ctx.arc(0, 0, outerR, 0, Math.PI * 2);
       ctx.strokeStyle = 'rgba(244, 241, 234, 0.11)'; ctx.lineWidth = 1; ctx.stroke();
@@ -813,25 +931,38 @@
       }
     }
 
+    // True Spherical Linear Interpolation (slerp) for Short & Trans-Pacific Great-Circle Arcs
     function drawNavigationArcs(cx, cy, R, now) {
       for (let a = 0; a < ARCS.length; a++) {
         const [fromId, toId] = ARCS[a];
         const orig = latLonToVec3(BEACONS[fromId].lat, BEACONS[fromId].lon, 1);
         const dest = latLonToVec3(BEACONS[toId].lat, BEACONS[toId].lon, 1);
+        const dot = Math.max(-0.999, Math.min(0.999, orig.x * dest.x + orig.y * dest.y + orig.z * dest.z));
+        const omega = Math.acos(dot);
+        const sinOmega = Math.sin(omega) || 1;
+        const steps = omega > 1.8 ? 54 : 36;
+
         ctx.beginPath();
         let started = false, packetPt = null;
-        const packetT = ((now * 0.00032 + a * 0.19) % 1);
+        const packetT = ((now * 0.00028 + a * 0.17) % 1);
 
-        for (let s = 0; s <= 36; s++) {
-          const t = s / 36;
-          const vx = orig.x * (1 - t) + dest.x * t, vy = orig.y * (1 - t) + dest.y * t, vz = orig.z * (1 - t) + dest.z * t;
-          const len = Math.hypot(vx, vy, vz) || 1, alt = 1 + 0.075 * Math.sin(Math.PI * t);
-          const p = projectVec3({ x: (vx / len) * alt, y: (vy / len) * alt, z: (vz / len) * alt }, cx, cy, R);
+        for (let s = 0; s <= steps; s++) {
+          const t = s / steps;
+          const w1 = Math.sin((1 - t) * omega) / sinOmega;
+          const w2 = Math.sin(t * omega) / sinOmega;
+          const alt = 1 + (omega > 1.8 ? 0.11 : 0.075) * Math.sin(Math.PI * t);
+          const p = projectVec3({
+            x: (orig.x * w1 + dest.x * w2) * alt,
+            y: (orig.y * w1 + dest.y * w2) * alt,
+            z: (orig.z * w1 + dest.z * w2) * alt
+          }, cx, cy, R);
+
           if (p.z > 0) {
             if (!started) { ctx.moveTo(p.x, p.y); started = true; } else ctx.lineTo(p.x, p.y);
-            if (Math.abs(t - packetT) < 0.022) packetPt = p;
+            if (Math.abs(t - packetT) < (1 / steps)) packetPt = p;
           } else started = false;
         }
+
         const isFocused = activeBeaconIds.includes(toId) && (fromId === 0 || activeBeaconIds.includes(fromId));
         ctx.strokeStyle = isFocused ? 'rgba(242, 184, 75, 0.72)' : 'rgba(108, 229, 232, 0.25)';
         ctx.lineWidth = isFocused ? 1.5 : 0.9;
@@ -846,34 +977,60 @@
 
     let lastAmbientStorm = performance.now();
 
+    function drawPillRect(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+
     function render() {
+      if (document.hidden) { rafId = null; return; }
       if (!width || !height) resize();
       const now = performance.now();
       ctx.clearRect(0, 0, width, height);
 
       for (const s of STARS) {
-        ctx.fillStyle = `rgba(244, 241, 234, ${Math.max(0.05, s.alpha + Math.sin(now * 0.0015 + s.phase) * 0.12)})`;
+        const twinkle = prefersReducedMotion ? 0 : Math.sin(now * 0.0015 + s.phase) * 0.12;
+        ctx.fillStyle = `rgba(244, 241, 234, ${Math.max(0.05, s.alpha + twinkle)})`;
         ctx.beginPath(); ctx.arc(s.x * width, s.y * height, s.r, 0, Math.PI * 2); ctx.fill();
       }
 
       if (targetLon !== null && targetLat !== null) {
         const dLon = targetLon - rotLon, dLat = targetLat - rotLat;
-        rotLon += dLon * 0.085; rotLat += dLat * 0.085;
+        const step = prefersReducedMotion ? 0.35 : 0.085;
+        rotLon += dLon * step; rotLat += dLat * step;
         if (Math.abs(dLon) < 0.002 && Math.abs(dLat) < 0.002) {
-          targetLon = null; targetLat = null; velLon = -0.0005; velLat = 0;
+          targetLon = null; targetLat = null;
+          velLon = prefersReducedMotion ? 0 : 0.00045;
+          velLat = 0;
         }
       } else if (!isDragging) {
-        rotLon += velLon;
-        rotLat = Math.max(-1.35, Math.min(1.35, rotLat + velLat));
-        velLon += ((isPanelOpen ? -0.00045 : -0.0012) - velLon) * 0.025;
-        velLat *= 0.92;
+        if (!prefersReducedMotion) {
+          // Prograde West-to-East Earth spin (+velLon moves continents left-to-right across front face)
+          rotLon += velLon;
+          rotLat = Math.max(-1.35, Math.min(1.35, rotLat + velLat));
+          velLon += ((isPanelOpen ? 0.00045 : 0.0012) - velLon) * 0.025;
+          velLat *= 0.92;
+        } else {
+          velLon *= 0.85; velLat *= 0.85;
+        }
       }
 
       const centerLonDeg = (((-rotLon / DEG) + 180) % 360 + 360) % 360 - 180;
       const centerLatDeg = rotLat / DEG;
       const hdg = (((-rotLon / DEG) % 360) + 360) % 360;
-      azimuthReadout.textContent = `HDG ${String(Math.round(hdg)).padStart(3, '0')}° · ${centerLatDeg >= 0 ? 'NORTH' : 'SOUTH'} HEMISPHERE`;
-      fpsStamp.textContent = `CENTER ${Math.abs(centerLatDeg).toFixed(1)}°${centerLatDeg >= 0 ? 'N' : 'S'} ${Math.abs(centerLonDeg).toFixed(1)}°${centerLonDeg >= 0 ? 'E' : 'W'} · DRAG OR TAP SPHERE`;
+      const nextAzimuth = `HDG ${String(Math.round(hdg)).padStart(3, '0')}° · ${centerLatDeg >= 0 ? 'NORTH' : 'SOUTH'} HEMISPHERE`;
+      if (nextAzimuth !== lastAzimuthText) { azimuthReadout.textContent = nextAzimuth; lastAzimuthText = nextAzimuth; }
+      const nextFps = `CENTER ${Math.abs(centerLatDeg).toFixed(1)}°${centerLatDeg >= 0 ? 'N' : 'S'} ${Math.abs(centerLonDeg).toFixed(1)}°${centerLonDeg >= 0 ? 'E' : 'W'} · PROGRADE W→E`;
+      if (nextFps !== lastFpsText) { fpsStamp.textContent = nextFps; lastFpsText = nextFps; }
 
       const { cx, cy, R } = getSphereMetrics();
 
@@ -889,19 +1046,27 @@
       ctx.fillStyle = coreGrad; ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill();
       ctx.strokeStyle = 'rgba(242, 184, 75, 0.34)'; ctx.lineWidth = 1.2; ctx.stroke();
 
-      drawAstrolabeRing(cx, cy, R, now);
+      drawAstrolabeRing(cx, cy, R, prefersReducedMotion ? 0 : now);
       drawGraticulePass(cx, cy, R, false);
 
+      // Single projection pass for back & front land dots
+      const frontLand = [];
+      ctx.fillStyle = 'rgba(120, 136, 165, 0.06)';
       for (let i = 0; i < LAND_POINTS.length; i++) {
         const p = projectVec3(LAND_POINTS[i], cx, cy, R);
-        if (p.z < 0 && p.z > -0.6) { ctx.fillStyle = 'rgba(120, 136, 165, 0.06)'; ctx.fillRect(p.x - 0.45, p.y - 0.45, 0.9, 0.9); }
+        if (p.z >= 0) {
+          frontLand.push(p);
+        } else if (p.z > -0.6) {
+          ctx.fillRect(p.x - 0.45, p.y - 0.45, 0.9, 0.9);
+        }
       }
 
       drawGraticulePass(cx, cy, R, true);
 
-      for (let i = 0; i < LAND_POINTS.length; i++) {
-        const p = projectVec3(LAND_POINTS[i], cx, cy, R);
-        if (p.z >= 0) { ctx.fillStyle = `rgba(216, 224, 238, ${0.22 + p.z * 0.5})`; ctx.fillRect(p.x - 0.7, p.y - 0.7, 1.4, 1.4); }
+      for (let i = 0; i < frontLand.length; i++) {
+        const p = frontLand[i];
+        ctx.fillStyle = `rgba(216, 224, 238, ${0.22 + p.z * 0.5})`;
+        ctx.fillRect(p.x - 0.7, p.y - 0.7, 1.4, 1.4);
       }
 
       drawNavigationArcs(cx, cy, R, now);
@@ -911,7 +1076,17 @@
         return { ...b, x: p.x, y: p.y, z: p.z };
       });
 
-      const pulse = (Math.sin(now * 0.0045) + 1) * 0.5;
+      // Fire deferred lightning bolt once target beacon rotates into front hemisphere
+      if (pendingBoltBeaconId !== null) {
+        const targetProj = projectedBeacons.find(p => p.id === pendingBoltBeaconId);
+        const settled = targetLon === null || (Math.abs(targetLon - rotLon) < 0.22 && Math.abs(targetLat - rotLat) < 0.22);
+        if (targetProj && targetProj.z > 0.2 && settled) {
+          triggerLightningToScreenPoint(targetProj.x, targetProj.y, cx, cy, R, false);
+          pendingBoltBeaconId = null;
+        }
+      }
+
+      const pulse = prefersReducedMotion ? 0.5 : (Math.sin(now * 0.0045) + 1) * 0.5;
       for (const b of projectedBeacons) {
         if (b.z < 0) continue;
         const isSelected = activeBeaconIds.includes(b.id);
@@ -920,18 +1095,32 @@
         ctx.lineWidth = isSelected ? 1.5 : 1; ctx.stroke();
 
         ctx.beginPath(); ctx.arc(b.x, b.y, isSelected ? 4 : 3, 0, Math.PI * 2);
-        ctx.fillStyle = isSelected ? '#FFE082' : '#F2B84B'; ctx.fill();
+        ctx.fillStyle = isSelected ? '#FFE082' : (b.id === 6 ? '#6CE5E8' : '#F2B84B');
+        ctx.fill();
 
-        if (b.z > 0.14 && (R > 118 || isSelected)) {
+        if (b.z > 0.14 && (R > 110 || isSelected)) {
           ctx.font = `${isSelected ? '600' : '500'} 9.2px "JetBrains Mono", monospace`;
+          const textW = ctx.measureText(b.code).width;
+          const padX = 5, pillH = 15, pillW = textW + padX * 2;
           const goLeft = b.align === 'left';
-          ctx.textAlign = goLeft ? 'right' : 'left'; ctx.textBaseline = 'middle';
-          ctx.fillStyle = isSelected ? '#FFE082' : 'rgba(244, 241, 234, 0.84)';
-          ctx.fillText(b.code, b.x + (goLeft ? -11 : 11), b.y + (b.dy || 0));
+          let pillX = goLeft ? (b.x - 10 - pillW) : (b.x + 10);
+          pillX = Math.max(8, Math.min(width - pillW - 8, pillX));
+          const pillY = b.y + (b.dy || 0) - pillH * 0.5;
+
+          drawPillRect(pillX, pillY, pillW, pillH, 4);
+          ctx.fillStyle = isSelected ? 'rgba(10, 15, 28, 0.86)' : 'rgba(5, 8, 15, 0.72)';
+          ctx.fill();
+          ctx.strokeStyle = isSelected ? 'rgba(242, 184, 75, 0.42)' : 'rgba(244, 241, 234, 0.12)';
+          ctx.lineWidth = 0.75;
+          ctx.stroke();
+
+          ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+          ctx.fillStyle = isSelected ? '#FFE082' : 'rgba(244, 241, 234, 0.88)';
+          ctx.fillText(b.code, pillX + padX, pillY + pillH * 0.5 + 0.5);
         }
       }
 
-      if (now - lastAmbientStorm > 6500) {
+      if (!prefersReducedMotion && now - lastAmbientStorm > 6500) {
         lastAmbientStorm = now;
         const vis = projectedBeacons.filter(b => b.z > 0.15);
         if (vis.length) {
@@ -957,47 +1146,74 @@
         ctx.restore();
       }
 
-      requestAnimationFrame(render);
+      rafId = requestAnimationFrame(render);
     }
-    requestAnimationFrame(render);
+
+    function startRenderLoop() {
+      if (rafId === null) {
+        lastAmbientStorm = performance.now();
+        rafId = requestAnimationFrame(render);
+      }
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) startRenderLoop();
+    });
+    startRenderLoop();
 
     const SECTION_META = {
       capabilities: 'SECTOR 01 // CAPABILITIES',
       work: 'SECTOR 02 // VERIFIED WORK',
-      studio: 'SECTOR 03 // STUDIO ETHOS',
+      studio: 'SECTOR 03 // STUDIO & 24/7 OPS',
       inquire: 'SECTOR 04 // DIRECT DISPATCH'
     };
 
-    function openSection(secId, beaconIdx = null) {
+    function openSection(secId, beaconIdx = null, syncHash = true) {
+      if (!SECTION_META[secId]) return;
       isPanelOpen = true;
       document.body.classList.add('panel-open');
       document.querySelectorAll('.panel-section').forEach(el => el.classList.toggle('active', el.id === `sec-${secId}`));
-      document.querySelectorAll('.dock-tab').forEach(btn => btn.classList.toggle('active', btn.dataset.sec === secId));
+      document.querySelectorAll('.dock-tab').forEach(btn => {
+        const isActive = btn.dataset.sec === secId;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-selected', String(isActive));
+      });
       document.getElementById('drawerCoordLabel').textContent = SECTION_META[secId] || 'TELEMETRY';
       document.getElementById('drawerBody').scrollTop = 0;
 
+      if (syncHash && window.location.hash !== `#${secId}`) {
+        try { history.replaceState(null, '', `#${secId}`); } catch (_) {}
+      }
+
       if (beaconIdx !== null) {
         lockOntoBeacon(beaconIdx, true, BEACONS[beaconIdx]?.caseKey === 'linksdao');
-        if (secId === 'work') highlightCaseByKey(BEACONS[beaconIdx].caseKey);
+        if (secId === 'work' && BEACONS[beaconIdx]?.caseKey) highlightCaseByKey(BEACONS[beaconIdx].caseKey);
       } else if (secId === 'capabilities') {
         activeBeaconIds = [0, 1, 2, 4];
         slerpToLatLon(43.5, -45.0, '43.50°N · 45.00°W // NA–UK CORRIDOR');
         fireCenterPulse();
       } else if (secId === 'studio') {
-        activeBeaconIds = [0, 1, 2];
-        slerpToLatLon(45.0, -52.0, '45.00°N · 52.00°W // TRANSATLANTIC');
+        activeBeaconIds = [0, 6];
+        slerpToLatLon(42.0, -52.0, 'PHL ↔ ADL // 24/7 COVERAGE');
         fireCenterPulse();
       } else if (secId === 'inquire') {
         lockOntoBeacon(0, true, false);
       }
     }
 
+    function openCaseDirect(caseKey, beaconIdx) {
+      openSection('work', beaconIdx);
+      highlightCaseByKey(caseKey);
+    }
+
+    function onCardKey(e, caseKey, beaconIdx) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        focusCaseCard(caseKey, beaconIdx);
+      }
+    }
+
     function fireCenterPulse() {
-      setTimeout(() => {
-        const { cx, cy, R } = getSphereMetrics();
-        const vis = projectedBeacons.find(b => b.id === 0 && b.z > 0);
-        if (vis) triggerLightningToScreenPoint(vis.x, vis.y, cx, cy, R, false);
-      }, 140);
+      pendingBoltBeaconId = 0;
     }
 
     function focusCaseCard(caseKey, beaconIdx) {
@@ -1009,19 +1225,41 @@
       document.querySelectorAll('.case-card').forEach(card => card.classList.toggle('focused', card.dataset.case === caseKey));
     }
 
-    function closeDrawerAndReset() {
+    function closeDrawerAndReset(syncHash = true) {
       isPanelOpen = false;
+      pendingBoltBeaconId = null;
       document.body.classList.remove('panel-open');
-      document.querySelectorAll('.dock-tab').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.dock-tab').forEach(btn => {
+        btn.classList.remove('active');
+        btn.setAttribute('aria-selected', 'false');
+      });
       activeBeaconIds = [0];
-      slerpToLatLon(42.0, -52.0, '39.95°N · 75.16°W // PHL');
+      slerpToLatLon(42.0, -72.0, '39.95°N · 75.16°W // PHL');
+      if (syncHash && window.location.hash) {
+        try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (_) {}
+      }
     }
 
     function selectVector(btn) {
-      document.querySelectorAll('.vector-pill').forEach(p => p.classList.remove('selected'));
+      document.querySelectorAll('.vector-pill').forEach(p => {
+        p.classList.remove('selected');
+        p.setAttribute('aria-pressed', 'false');
+      });
       btn.classList.add('selected');
+      btn.setAttribute('aria-pressed', 'true');
       document.getElementById('inpVector').value = btn.textContent.trim();
     }
+
+    function applyHashRoute() {
+      const hash = window.location.hash.replace('#', '').toLowerCase();
+      if (SECTION_META[hash]) {
+        openSection(hash, hash === 'work' || hash === 'inquire' ? 0 : null, false);
+      } else if (!hash && isPanelOpen) {
+        closeDrawerAndReset(false);
+      }
+    }
+    window.addEventListener('hashchange', applyHashRoute);
+    applyHashRoute();
 
     window.addEventListener('keydown', (e) => {
       if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
@@ -1040,6 +1278,9 @@
 
     async function handleInquirySubmit(e) {
       e.preventDefault();
+      const honey = document.getElementById('inpHoney');
+      if (honey && honey.value) return;
+
       const btn = document.getElementById('submitBtn');
       const status = document.getElementById('formStatus');
       const name = document.getElementById('inpName').value.trim();
@@ -1050,6 +1291,7 @@
       btn.disabled = true;
       btn.textContent = 'Transmitting...';
       status.className = 'form-status';
+      status.textContent = '';
 
       const mailtoHref = `mailto:cooper@aboltc.com?subject=${encodeURIComponent(`[aboltc Inquiry] ${scope} — ${name}`)}&body=${encodeURIComponent(`Name/Org: ${name}\nReply Email: ${email}\nScope: ${scope}\n\n${message}`)}`;
 
@@ -1057,7 +1299,7 @@
         btn.disabled = false;
         btn.textContent = 'Transmit to aboltc ⚡';
         status.className = 'form-status fallback';
-        status.innerHTML = `Local preview detected — opening pre-filled dispatch to <strong>cooper@aboltc.com</strong>. Once live on Vercel, this submits directly in-page.`;
+        status.textContent = 'Local preview detected — opening pre-filled dispatch to cooper@aboltc.com. Once live on Vercel, this submits directly in-page.';
         window.location.href = mailtoHref;
         return;
       }
@@ -1066,15 +1308,24 @@
         const res = await fetch('https://formsubmit.co/ajax/cooper@aboltc.com', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ _subject: `[aboltc.com] ${scope} — ${name}`, name, email, scope, message })
+          body: JSON.stringify({ _subject: `[aboltc.com] ${scope} — ${name}`, _honey: '', name, email, scope, message })
         });
         if (!res.ok) throw new Error('Status ' + res.status);
         status.className = 'form-status ok';
         status.textContent = 'Transmission received. We will reply from cooper@aboltc.com shortly.';
         e.target.reset();
+        const firstPill = document.querySelector('#vectorPills .vector-pill');
+        if (firstPill) selectVector(firstPill);
       } catch (err) {
         status.className = 'form-status fallback';
-        status.innerHTML = `Direct relay fallback — <a href="${mailtoHref}" style="color:#FFE082;text-decoration:underline;">click here to send via your mail client</a>.`;
+        status.textContent = 'Direct relay fallback — ';
+        const link = document.createElement('a');
+        link.href = mailtoHref;
+        link.textContent = 'click here to send via your mail client';
+        link.style.color = '#FFE082';
+        link.style.textDecoration = 'underline';
+        status.appendChild(link);
+        status.appendChild(document.createTextNode('.'));
       } finally {
         btn.disabled = false;
         btn.textContent = 'Transmit to aboltc ⚡';
