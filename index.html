@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0b0d14" />
   <title>aboltc — Growth engineering, owned IP, and digital systems</title>
-  <meta name="description" content="Philadelphia growth engineering, digital product backends, automated content systems, and community operations with 24-hour US–Australia coverage." />
+  <meta name="description" content="Philadelphia growth engineering, digital product backends, automated content systems, and community operations studio." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="aboltc" />
   <meta property="og:title" content="aboltc — Growth engineering, owned IP, and digital systems" />
-  <meta property="og:description" content="Paid acquisition funnels, digital product backends, automated content pipelines, and brand communities from Philadelphia with 24-hour US–Australia coverage." />
+  <meta property="og:description" content="Paid acquisition funnels, digital product backends, automated content pipelines, and brand communities." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="aboltc — Growth engineering, owned IP, and digital systems" />
   <meta name="twitter:description" content="Paid acquisition funnels, digital product backends, automated content pipelines, and brand communities." />
@@ -94,7 +94,6 @@
     .header-right { pointer-events: auto; display: flex; align-items: center; gap: 16px; }
     .header-loc { font-size: 13px; color: var(--text-secondary); }
 
-    /* Off-White Primary Button (Dark-Mode Craft Rule) */
     .btn-primary {
       background: var(--text-primary); color: var(--bg-canvas);
       border: 1px solid var(--text-primary); border-radius: 8px;
@@ -116,7 +115,7 @@
     }
     .btn-secondary:hover { background: var(--bg-elevated); border-color: var(--border-strong); }
 
-    /* Hero Overlay — Zero Eyebrows, Zero Italic Gold Words, Zero Trailing Period */
+    /* Hero Overlay */
     .orbit-hero {
       position: fixed; left: 24px; right: 24px; bottom: calc(80px + env(safe-area-inset-bottom));
       z-index: 10; pointer-events: none; display: flex; flex-direction: column;
@@ -165,7 +164,7 @@
     .trust-link:hover { color: var(--text-primary); }
     .trust-sep { color: var(--text-muted); opacity: 0.5; }
 
-    /* Spatial Drawer — Matte Surface, 16px Outer Radius, Quiet Hairlines */
+    /* Spatial Drawer */
     .spatial-drawer {
       position: fixed; top: 68px; right: 24px; bottom: 80px;
       width: min(540px, calc(100vw - 48px)); z-index: 18;
@@ -212,7 +211,7 @@
       margin-bottom: 24px; max-width: 60ch;
     }
 
-    /* 01: Capabilities — Editorial Hairline Ledger (Replaces 4 Identical Boxes) */
+    /* 01: Capabilities — Editorial Hairline Ledger */
     .ledger-list { display: flex; flex-direction: column; border-top: 1px solid var(--border-subtle); }
     .ledger-item { padding: 16px 0; border-bottom: 1px solid var(--border-subtle); }
     .ledger-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
@@ -248,24 +247,17 @@
       color: var(--text-primary); border-color: var(--border-strong); background: rgba(255, 255, 255, 0.07);
     }
 
-    /* 03: Studio — Asymmetric Coverage Block + Facts Ledger */
-    .ops-block {
-      background: var(--bg-elevated); border: 1px solid var(--border-subtle);
-      border-radius: 10px; padding: 16px; margin-bottom: 20px;
-    }
-    .ops-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .ops-title { font-size: 14px; font-weight: 500; color: var(--text-primary); }
-    .ops-desc { font-size: 13.5px; line-height: 1.55; color: var(--text-secondary); }
-
+    /* 03: Studio — Standardized Facts Ledger */
     .facts-dl { border-top: 1px solid var(--border-subtle); margin-bottom: 24px; }
     .fact-row {
       display: grid; grid-template-columns: 140px 1fr; gap: 16px;
-      padding: 12px 0; border-bottom: 1px solid var(--border-subtle); font-size: 13.5px;
+      padding: 14px 0; border-bottom: 1px solid var(--border-subtle); font-size: 13.5px;
     }
     .fact-dt { color: var(--text-muted); }
-    .fact-dd { color: var(--text-secondary); line-height: 1.5; }
+    .fact-dd { color: var(--text-secondary); line-height: 1.55; }
+    .fact-coords { margin-top: 8px; }
 
-    /* 04: Contact Form — Clean 8px Radius Controls, Sentence-Case Labels */
+    /* 04: Contact Form */
     .inquire-form { display: flex; flex-direction: column; gap: 16px; }
     .field-group { display: flex; flex-direction: column; gap: 6px; }
     .field-label { font-size: 13px; font-weight: 500; color: var(--text-secondary); }
@@ -298,7 +290,7 @@
     .form-status.ok { display: block; background: rgba(48, 164, 108, 0.12); border: 1px solid rgba(48, 164, 108, 0.35); color: #d1fae5; }
     .form-status.fallback { display: block; background: var(--bg-elevated); border: 1px solid var(--border-strong); color: var(--text-primary); }
 
-    /* Bottom Segmented Navigation Bar — 10px Outer / 6px Inner Nested Radius (Not a Pill) */
+    /* Bottom Segmented Navigation Bar */
     .spatial-dock-wrap {
       position: fixed; left: 0; right: 0; bottom: max(16px, env(safe-area-inset-bottom));
       z-index: 22; display: flex; justify-content: center; padding: 0 16px; pointer-events: none;
@@ -365,7 +357,7 @@
     </button>
 
     <div class="header-right">
-      <span class="header-loc">Philadelphia · Adelaide</span>
+      <span class="header-loc">Philadelphia, PA</span>
       <button type="button" class="btn-primary" onclick="openSection('inquire', 0)">Start a project</button>
     </div>
   </header>
@@ -434,7 +426,7 @@
           <div class="ledger-item">
             <div class="ledger-head">
               <h3 class="ledger-title">Community architecture &amp; stakeholder comms</h3>
-              <span class="ledger-meta">Member systems · 24/7 ops</span>
+              <span class="ledger-meta">Member systems · Launch ops</span>
             </div>
             <p class="ledger-desc">High-trust member ecosystems, Discord architecture, executive communications, and launch operations tested across global entertainment, automotive, and hospitality brands.</p>
           </div>
@@ -502,19 +494,6 @@
         <h2 class="panel-title">Independent, senior-led execution</h2>
         <p class="panel-lead">Founded in Philadelphia in 2022, aboltc works directly with creators, consumer and golf brands, and technology teams to replace agency bloat with instrumented funnels and owned digital assets.</p>
 
-        <div class="ops-block">
-          <div class="ops-top">
-            <span class="ops-title">24-hour US &amp; Australia coverage</span>
-            <div class="coord-group">
-              <button type="button" class="case-coord" onclick="lockOntoBeacon(0, true, false)">39.95°N, 75.16°W · PHL</button>
-              <button type="button" class="case-coord" onclick="lockOntoBeacon(6, true, false)">34.93°S, 138.60°E · ADL</button>
-            </div>
-          </div>
-          <p class="ops-desc">
-            Paired with scalable operations in Adelaide, South Australia (+15.5h from Philadelphia), we provide continuous launch coverage, campaign monitoring, and round-the-clock community support when engagements require it.
-          </p>
-        </div>
-
         <dl class="facts-dl">
           <div class="fact-row">
             <dt class="fact-dt">Client range</dt>
@@ -527,6 +506,16 @@
           <div class="fact-row">
             <dt class="fact-dt">Structure</dt>
             <dd class="fact-dd">Focused monthly retainers or base-plus-upside revenue partnerships</dd>
+          </div>
+          <div class="fact-row">
+            <dt class="fact-dt">Coverage</dt>
+            <dd class="fact-dd">
+              Philadelphia HQ with scalable support in Adelaide, Australia for 24-hour launch and community coverage when needed
+              <div class="coord-group fact-coords">
+                <button type="button" class="case-coord" onclick="lockOntoBeacon(0, true, false)">39.95°N, 75.16°W · PHL</button>
+                <button type="button" class="case-coord" onclick="lockOntoBeacon(6, true, false)">34.93°S, 138.60°E · ADL</button>
+              </div>
+            </dd>
           </div>
         </dl>
 
@@ -554,7 +543,7 @@
               <button type="button" class="vector-pill selected" aria-pressed="true" onclick="selectVector(this)">Growth &amp; paid funnels</button>
               <button type="button" class="vector-pill" aria-pressed="false" onclick="selectVector(this)">Owned-IP / creator backend</button>
               <button type="button" class="vector-pill" aria-pressed="false" onclick="selectVector(this)">AI content pipeline</button>
-              <button type="button" class="vector-pill" aria-pressed="false" onclick="selectVector(this)">Community &amp; 24/7 ops</button>
+              <button type="button" class="vector-pill" aria-pressed="false" onclick="selectVector(this)">Community &amp; comms</button>
             </div>
             <input type="hidden" id="inpVector" name="scope" value="Growth & paid funnels" />
           </div>
@@ -591,7 +580,6 @@
     const DEG = Math.PI / 180;
     let width = 0, height = 0, dpr = 1;
 
-    // 7 Global Beacons — Mixed-Case Calm Labels
     const BEACONS = [
       { id: 0, sec: 'work',   caseKey: 'highrises', code: 'PHL · Studio HQ',    lat: 39.95,  lon: -75.16,  align: 'right', dy: -2 },
       { id: 1, sec: 'work',   caseKey: 'linksdao',  code: 'KC · LinksDAO',      lat: 39.01,  lon: -94.53,  align: 'left',  dy: -3 },
@@ -1125,7 +1113,7 @@
     const SECTION_META = {
       capabilities: 'Capabilities',
       work: 'Selected work',
-      studio: 'Studio & coverage',
+      studio: 'Studio',
       inquire: 'Contact'
     };
 
@@ -1156,7 +1144,7 @@
         slerpToLatLon(43.5, -45.0, '43.50°N, 45.00°W');
         fireCenterPulse();
       } else if (secId === 'studio') {
-        activeBeaconIds = [0, 6];
+        activeBeaconIds = [0];
         slerpToLatLon(42.0, -52.0, '39.95°N, 75.16°W');
         fireCenterPulse();
       } else if (secId === 'inquire') {
